@@ -210,6 +210,25 @@ footer {
 
 
 
+.card-link {
+    display: inline-block;
+    background: #999900;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.conjugaison:hover {
+    background: #087fc3;
+    transform: translateY(-3px);
+}
+
+
+
 
 
 
@@ -271,6 +290,26 @@ footer {
     margin: 10px 0;
     font-size: 16px;
 }
+
+
+.Conjugaison-card {
+    background: #13c50c70;
+   padding: 25px;        
+    border-radius: 12px;  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 @media (max-width: 650px) {
     .tense-container {
@@ -339,6 +378,29 @@ footer {
 }
 
 
+/* BARREEFFAMA GARA BITAA */
+
+.grammaire-page {
+    text-align: left;
+}
+
+.grammaire-page h2 {
+    text-align: left;
+}
+
+.grammaire-page > p {
+    text-align: left;
+}
+
+.lesson-container {
+    text-align: left;
+}
+
+.lesson-container h1,
+.lesson-container h2,
+.lesson-container p {
+    text-align: left;
+}
 
 
 
